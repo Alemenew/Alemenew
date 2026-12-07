@@ -97,8 +97,8 @@ I build production software that ships and holds up — from an **offline AI cop
 ## 📈 GitHub Stats
 
 <p align="center">
-  <img height="165" src="./profile/stats.svg" alt="GitHub stats"/>
-  <img height="165" src="./profile/top-langs.svg" alt="Top languages"/>
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Alemenew&show_icons=true&theme=radical&hide_border=true" alt="GitHub stats"/>
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Alemenew&layout=compact&theme=radical&hide_border=true" alt="Top languages"/>
 </p>
 
 ## 📊 Weekly Development Breakdown
